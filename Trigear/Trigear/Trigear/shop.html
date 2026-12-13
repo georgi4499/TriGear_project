@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - Trigear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/jpeg" href="img/icon.jpeg" />
+  </head>
+  <body>
+    <div>
+      <!-- Topbar -->
+      <div class="topbar text-white d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center py-2">
+          <div>
+            <a href="mailto:info@trigear.com" class="me-4"><i class="bi bi-envelope-fill me-2"></i>info@trigear.com</a>
+            <a href="tel:+6281234567890"><i class="bi bi-telephone-fill me-2"></i>+62 812-3456-7890</a>
+          </div>
+          <div class="d-flex gap-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Topbar End -->
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-trigear" data-bs-theme="dark">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <img src="img/logo.jpeg" alt="TriGear" height="70" class="rounded logo-img" />
+          </a>
+
+          <div class="d-flex align-items-center gap-3 ms-auto order-lg-3">
+            <a class="nav-link text-white position-relative" href="cart.html" aria-label="Keranjang">
+              <i class="bi bi-cart3 fs-5"></i>
+              <span class="badge rounded-pill position-absolute top-0 start-100 translate-middle">0</span>
+            </a>
+            <a class="nav-link text-white" href="login.html">Login</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse order-lg-2" id="menu">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="shop.html">Shop</a></li>
+                  <li><a class="dropdown-item" href="shop.html?category=running">Running</a></li>
+                  <li><a class="dropdown-item" href="shop.html?category=cycling">Cycling</a></li>
+                  <li><a class="dropdown-item" href="shop.html?category=swimming">Swimming</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+
+            <form class="d-flex my-2 my-lg-0 me-lg-3" role="search" action="shop.html" method="get">
+              <input class="form-control me-2" type="search" name="q" placeholder="Search" aria-label="Search" />
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+      <!-- Navbar End -->
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <div class="container">
+        <h1>Shop</h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-center mb-0">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Shop</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Products -->
+    <section class="container py-5">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+        <h2 class="mb-0">Product Catalog</h2>
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" class="btn filter-btn active" data-filter="all">All Products</button>
+          <button type="button" class="btn filter-btn" data-filter="running">Running</button>
+          <button type="button" class="btn filter-btn" data-filter="cycling">Cycling</button>
+          <button type="button" class="btn filter-btn" data-filter="swimming">Swimming</button>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="running">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 1" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Running</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 1</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="cycling">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 2" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Cycling</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 2</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="swimming">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 3" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Swimming</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 3</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="running">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 4" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Running</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 4</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="cycling">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 5" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Cycling</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 5</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="swimming">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 6" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Swimming</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 6</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="running">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 7" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Running</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 7</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="cycling">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 8" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Cycling</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 8</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="swimming">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 9" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Swimming</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>Product Name 9</h4>
+              <p>Short product description, replace with TriGear product data.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Products End -->
+
+    <!-- Footer -->
+    <footer class="footer text-white mt-5">
+      <div class="container py-5">
+        <div class="row g-5">
+          <div class="col-lg-3 col-md-6">
+            <img src="img/logo.jpeg" alt="TriGear" height="70" class="rounded mb-3" />
+            <p class="text-white-50">Triathlon gear for running, cycling, and swimming.</p>
+            <div class="d-flex gap-2">
+              <a href="#" class="social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="social-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="mb-3">Shop Info</h5>
+            <div class="d-flex flex-column">
+              <a class="footer-link" href="about.html">About Us</a>
+              <a class="footer-link" href="contact.html">Contact Us</a>
+              <a class="footer-link" href="#">Privacy Policy</a>
+              <a class="footer-link" href="#">Terms &amp; Condition</a>
+              <a class="footer-link" href="#">Return Policy</a>
+              <a class="footer-link" href="#">FAQs &amp; Help</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="mb-3">Categories</h5>
+            <div class="d-flex flex-column">
+              <a class="footer-link" href="shop.html">All Products</a>
+              <a class="footer-link" href="shop.html?category=running">Running</a>
+              <a class="footer-link" href="shop.html?category=cycling">Cycling</a>
+              <a class="footer-link" href="shop.html?category=swimming">Swimming</a>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="mb-3">Contact</h5>
+            <p class="text-white-50 mb-2"><i class="bi bi-geo-alt-fill tg-accent me-2"></i>TriGear store address</p>
+            <p class="text-white-50 mb-2"><i class="bi bi-envelope-fill tg-accent me-2"></i>info@trigear.com</p>
+            <p class="text-white-50 mb-0"><i class="bi bi-telephone-fill tg-accent me-2"></i>+62 812-3456-7890</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom py-3">
+        <div class="container text-center text-md-start text-white-50">&copy; 2026 TriGear. All rights reserved.</div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
