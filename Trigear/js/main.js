@@ -28,3 +28,22 @@ const category = new URLSearchParams(location.search).get("category");
 if (category && document.querySelector(`.filter-btn[data-filter="${category}"]`)) {
   filterProducts(category);
 }
+
+// Back to top button: show after scrolling, click to go to the top
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+  backToTop.classList.toggle("show", window.scrollY > 300);
+});
+
+backToTop.addEventListener("click", (e) => {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+// Preloader: hide it 1.5 seconds after the page has fully loaded
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    document.getElementById("preloader").classList.add("hide");
+  }, 1500);
+});
