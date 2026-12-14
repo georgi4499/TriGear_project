@@ -46,9 +46,10 @@
   transition: 0.3s;
 }
 .btn-tg:hover {
-  color: #333;
+  color: var(--tg-orange);
   background: transparent;
-  border-color: #ced4da;
+  border-color: var(--tg-orange);
+  box-shadow: var(--tg-glow-soft);
 }
 .product-item {
   height: 100%;
@@ -567,7 +568,6 @@
 .product-img img.img-low {
   object-position: center 80%;
 }
-
 
 /*** Sticky header (topbar + navbar) ***/
 .site-header {
