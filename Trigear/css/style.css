@@ -3,6 +3,9 @@
   --tg-teal-dark: #14504d;
   --tg-teal-darker: #0e2f2d;
   --tg-orange: #ff5a1f;
+  /* bayangan oranye "mewah" untuk semua elemen hover */
+  --tg-glow: 0 20px 40px rgba(255, 90, 31, 0.3), 0 8px 16px rgba(20, 80, 77, 0.15);
+  --tg-glow-soft: 0 8px 20px rgba(255, 90, 31, 0.25);
 }
 
 /*** Topbar ***/
@@ -38,20 +41,29 @@
 
 /*** Product cards ***/
 .btn-tg {
-  color: var(--tg-teal);
-  border: 1px solid var(--tg-orange);
+  color: #333;
+  border: 1px solid #ced4da;
+  transition: 0.3s;
 }
 .btn-tg:hover {
-  color: #fff;
-  background: var(--tg-orange);
-  border-color: var(--tg-orange);
+  color: #333;
+  background: transparent;
+  border-color: #ced4da;
 }
 .product-item {
   height: 100%;
   transition: 0.5s;
 }
 .product-item:hover {
-  box-shadow: 0 0 40px rgba(0, 0, 0, 0.25);
+  transform: translateY(-6px);
+  box-shadow: var(--tg-glow);
+}
+.product-item:hover .product-body {
+  border-color: var(--tg-orange);
+}
+.product-item:hover .btn-tg {
+  border-color: var(--tg-orange);
+  color: var(--tg-orange);
 }
 .product-img {
   overflow: hidden;
@@ -69,8 +81,33 @@
   background: var(--tg-orange);
 }
 .product-body {
-  border: 1px solid var(--tg-orange);
+  container-type: inline-size;
+  border: 1px solid #dee2e6;
   border-top: 0;
+  transition: 0.5s;
+}
+.product-body > .d-flex {
+  margin-top: auto;
+  flex-wrap: nowrap !important;
+  gap: 0.5rem !important;
+}
+.product-body > .d-flex p {
+  font-size: 1.05rem !important;
+  white-space: nowrap;
+}
+.product-body > .d-flex .btn {
+  white-space: nowrap;
+  padding: 0.375rem 0.75rem !important;
+  font-size: 0.9rem;
+}
+
+/* kalau kartu terlalu sempit, harga turun di atas tombol */
+@container (max-width: 269px) {
+  .product-body > .d-flex {
+    flex-direction: column;
+    flex-wrap: wrap !important;
+    align-items: flex-start !important;
+  }
 }
 
 /*** Footer ***/
@@ -85,7 +122,6 @@
 }
 .footer .footer-link:hover {
   color: var(--tg-orange);
-  padding-left: 4px;
 }
 .footer .social-btn {
   width: 40px;
@@ -102,6 +138,7 @@
 .footer .social-btn:hover {
   background: var(--tg-orange);
   color: #fff;
+  box-shadow: 0 0 18px rgba(255, 90, 31, 0.6);
 }
 .footer-bottom {
   background: #091f1e;
@@ -160,9 +197,23 @@
 .hero-box .btn-light {
   color: var(--tg-teal-dark);
 }
+/*** Hero overlay ***/
+.hero-slide {
+  position: relative;
+}
+.hero-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(20, 80, 77, 0.5), rgba(0, 0, 0, 0.3));
+}
+.hero-slide > * {
+  position: relative;
+}
 
 /*** Category filter ***/
 .filter-btn {
+  transition: 0.3s;
   background: #f4f6f8;
   color: #45595b;
   border: 0;
@@ -173,6 +224,9 @@
 .filter-btn.active {
   background: var(--tg-orange);
   color: #fff;
+}
+.filter-btn:hover {
+  box-shadow: var(--tg-glow-soft);
 }
 
 /*** Page header (about, shop, contact) ***/
@@ -195,9 +249,67 @@
   border: 1px solid var(--tg-orange);
   border-radius: 10px;
 }
+.about-box {
+  transition:
+    transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.5s ease;
+}
+.about-box:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--tg-glow);
+}
 .about-box i,
 .tg-icon {
   color: var(--tg-orange);
+}
+.about-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.about-logo {
+  position: relative;
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition:
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.6s ease;
+}
+.about-logo img {
+  display: block;
+  width: 100%;
+  transition: transform 0.8s ease;
+}
+.about-logo::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.9s ease;
+}
+.about-logo:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: var(--tg-glow);
+}
+.about-logo:hover img {
+  transform: scale(1.08);
+}
+.about-logo:hover::after {
+  left: 140%;
+}
+.about-logo:focus-visible {
+  outline: 3px solid var(--tg-orange);
+  outline-offset: 4px;
 }
 
 /*** Shop by category ***/
@@ -229,7 +341,7 @@
 .category-card:hover {
   color: #fff;
   transform: translateY(-6px);
-  box-shadow: 0 0 40px rgba(0, 0, 0, 0.25);
+  box-shadow: var(--tg-glow);
 }
 .category-card .category-icon {
   position: absolute;
@@ -312,6 +424,12 @@
   margin-bottom: 12px;
   overflow: hidden;
 }
+.faq-accordion .accordion-item {
+  transition: box-shadow 0.4s ease;
+}
+.faq-accordion .accordion-item:hover {
+  box-shadow: var(--tg-glow-soft);
+}
 .faq-accordion .accordion-button {
   background: #fff;
   box-shadow: none;
@@ -334,7 +452,7 @@
   transition: 0.8s;
 }
 .logo-img:hover {
-  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 0 25px rgba(255, 90, 31, 0.6);
 }
 
 /*** Back to top ***/
@@ -378,8 +496,8 @@
   justify-content: center;
   background: radial-gradient(circle at center, var(--tg-teal-dark), var(--tg-teal-darker));
   transition:
-    transform 0.8s ease,
-    visibility 0.8s;
+    transform 0.5s ease,
+    visibility 0.5s;
 }
 #preloader.hide {
   transform: translateY(-100%);
@@ -419,4 +537,52 @@
   100% {
     transform: translateX(250%);
   }
+}
+
+/*** Product image size ***/
+.product-img img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/*** Equal height product cards ***/
+.product-col {
+  display: flex;
+}
+.product-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.product-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+/*** Preloader: only on first visit and reload ***/
+.no-preloader #preloader {
+  display: none;
+}
+
+.product-img img.img-low {
+  object-position: center 80%;
+}
+
+
+/*** Sticky header (topbar + navbar) ***/
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+.site-header .topbar {
+  max-height: 60px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+.site-header.scrolled .topbar {
+  max-height: 0;
+}
+.site-header.scrolled .navbar-trigear {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
 }

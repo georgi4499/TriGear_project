@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      const navType = performance.getEntriesByType("navigation")[0]?.type;
+      if (sessionStorage.getItem("preloaded") && navType !== "reload") {
+        document.documentElement.classList.add("no-preloader");
+      }
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trigear</title>
@@ -167,14 +173,14 @@
         <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="running">
           <div class="rounded position-relative product-item">
             <div class="product-img">
-              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 1" />
+              <img src="img/adizero.jpg" class="img-fluid w-100" alt="Carbon Running Shoes" />
             </div>
             <div class="text-white px-3 py-1 rounded position-absolute product-badge">Running</div>
             <div class="p-4 rounded-bottom product-body">
-              <h4>Product Name 1</h4>
+              <h4>Adizero Evo SL</h4>
               <p>Short product description, replace with TriGear product data.</p>
               <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
-                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 2.250.000</p>
                 <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
               </div>
             </div>
@@ -183,14 +189,14 @@
         <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="cycling">
           <div class="rounded position-relative product-item">
             <div class="product-img">
-              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 2" />
+              <img src="img/road-bike.jpg" class="img-fluid w-100" alt="Black Road Bike" loading="lazy" />
             </div>
             <div class="text-white px-3 py-1 rounded position-absolute product-badge">Cycling</div>
             <div class="p-4 rounded-bottom product-body">
-              <h4>Product Name 2</h4>
+              <h4>Black Road Bike</h4>
               <p>Short product description, replace with TriGear product data.</p>
               <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
-                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 8.000.000</p>
                 <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
               </div>
             </div>
@@ -199,14 +205,29 @@
         <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="swimming">
           <div class="rounded position-relative product-item">
             <div class="product-img">
-              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 3" />
+              <img
+                src="img/products/arena-cobra-core-swipe.jpg"
+                class="img-fluid w-100"
+                alt="Arena Cobra Core Swipe Goggles"
+                loading="lazy"
+                data-remote="https://www.swimoutlet.com/cdn/shop/files/8640715915432-aquasageblack.jpg?v=1785258243"
+                onerror="
+                  if (!this.dataset.tried) {
+                    this.dataset.tried = 1;
+                    this.src = this.dataset.remote;
+                  } else {
+                    this.onerror = null;
+                    this.src = 'img/product-placeholder.svg';
+                  }
+                "
+              />
             </div>
             <div class="text-white px-3 py-1 rounded position-absolute product-badge">Swimming</div>
             <div class="p-4 rounded-bottom product-body">
-              <h4>Product Name 3</h4>
-              <p>Short product description, replace with TriGear product data.</p>
+              <h4>Arena Cobra Core Swipe Goggles</h4>
+              <p>Competitive anti-fog mirrored goggles with Swipe technology that refreshes with a quick swipe.</p>
               <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
-                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 1.195.000</p>
                 <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
               </div>
             </div>
@@ -215,14 +236,14 @@
         <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="running">
           <div class="rounded position-relative product-item">
             <div class="product-img">
-              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 4" />
+              <img src="img/garmin.jpg" class="img-fluid w-100" alt="Running Smartwatch" />
             </div>
             <div class="text-white px-3 py-1 rounded position-absolute product-badge">Running</div>
             <div class="p-4 rounded-bottom product-body">
-              <h4>Product Name 4</h4>
+              <h4>fēnix 9</h4>
               <p>Short product description, replace with TriGear product data.</p>
               <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
-                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 18.790.000</p>
                 <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
               </div>
             </div>
@@ -231,14 +252,14 @@
         <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="cycling">
           <div class="rounded position-relative product-item">
             <div class="product-img">
-              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 5" />
+              <img src="img/tri-bike.jpg" class="img-fluid w-100" alt="Triathlon Time Trial Bike" loading="lazy" />
             </div>
             <div class="text-white px-3 py-1 rounded position-absolute product-badge">Cycling</div>
             <div class="p-4 rounded-bottom product-body">
-              <h4>Product Name 5</h4>
+              <h4>Triathlon Time Trial Bike</h4>
               <p>Short product description, replace with TriGear product data.</p>
               <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
-                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 50.000.000</p>
                 <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
               </div>
             </div>
@@ -247,14 +268,45 @@
         <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="swimming">
           <div class="rounded position-relative product-item">
             <div class="product-img">
-              <img src="img/product-placeholder.svg" class="img-fluid w-100" alt="Product Name 6" />
+              <img
+                src="img/products/speedo-silicone-swim-cap.jpg"
+                class="img-fluid w-100"
+                alt="Speedo Elastomeric Silicone Swim Cap"
+                loading="lazy"
+                data-remote="https://www.swimoutlet.com/cdn/shop/files/8638895554728-indigoglow.jpg?v=1796126340"
+                onerror="
+                  if (!this.dataset.tried) {
+                    this.dataset.tried = 1;
+                    this.src = this.dataset.remote;
+                  } else {
+                    this.onerror = null;
+                    this.src = 'img/product-placeholder.svg';
+                  }
+                "
+              />
             </div>
             <div class="text-white px-3 py-1 rounded position-absolute product-badge">Swimming</div>
             <div class="p-4 rounded-bottom product-body">
-              <h4>Product Name 6</h4>
+              <h4>Speedo Elastomeric Silicone Swim Cap</h4>
+              <p>Soft, durable silicone swim cap with a textured interior that helps keep hair in place.</p>
+              <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 330.000</p>
+                <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 col-xl-3 product-col" data-category="running">
+          <div class="rounded position-relative product-item">
+            <div class="product-img">
+              <img src="img/metaspeed.jpeg" class="img-fluid w-100" alt="Running Smartwatch" />
+            </div>
+            <div class="text-white px-3 py-1 rounded position-absolute product-badge">Running</div>
+            <div class="p-4 rounded-bottom product-body">
+              <h4>ASICS Metaspeed Sky Tokyo</h4>
               <p>Short product description, replace with TriGear product data.</p>
               <div class="d-flex justify-content-between align-items-center flex-lg-wrap gap-2">
-                <p class="text-dark fs-5 fw-bold mb-0">Rp 000.000</p>
+                <p class="text-dark fs-5 fw-bold mb-0">Rp 4.299.000</p>
                 <a href="#" class="btn btn-tg rounded-pill px-3 add-to-cart"><i class="bi bi-cart3 me-2"></i>Add to cart</a>
               </div>
             </div>
