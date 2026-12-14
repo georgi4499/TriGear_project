@@ -197,6 +197,14 @@
 }
 .hero-box .btn-light {
   color: var(--tg-teal-dark);
+  transition: 0.3s;
+}
+.hero-box .btn-light:hover {
+  background: var(--tg-orange);
+  border-color: var(--tg-orange);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: var(--tg-glow-soft);
 }
 /*** Hero overlay ***/
 .hero-slide {
