@@ -1,0 +1,1 @@
+<img src="{{ asset($src) }}" class="cart-thumb" alt="{{ $alt }}"@if (!empty($remote)) data-remote="{{ $remote }}" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src=this.dataset.remote}else{this.onerror=null;this.src='{{ asset('img/product-placeholder.svg') }}'}"@else onerror="this.onerror=null;this.src='{{ asset('img/product-placeholder.svg') }}'"@endif />

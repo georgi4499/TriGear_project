@@ -1,0 +1,53 @@
+/*
+ * Style tambahan untuk halaman baru (login, cart, checkout, orders).
+ * style.css milik TriGear TIDAK diubah sama sekali.
+ */
+.btn-tg-solid {
+  background: var(--tg-orange);
+  border: 1px solid var(--tg-orange);
+  color: #fff;
+  transition: 0.3s;
+}
+.btn-tg-solid:hover {
+  background: transparent;
+  color: var(--tg-orange);
+  border-color: var(--tg-orange);
+  box-shadow: var(--tg-glow-soft);
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+}
+
+.cart-thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* fokus oranye hanya untuk form di halaman baru (form Contact tidak terpengaruh) */
+.tg-form .form-control:focus,
+.tg-form .form-select:focus {
+  border-color: var(--tg-orange);
+  box-shadow: 0 0 0 0.2rem rgba(255, 90, 31, 0.25);
+}
+.tg-form .form-check-input:checked {
+  background-color: var(--tg-orange);
+  border-color: var(--tg-orange);
+}
+.tg-form .form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 90, 31, 0.25);
+}
+
+.pagination .page-link {
+  color: var(--tg-teal-dark);
+}
+.pagination .active > .page-link {
+  background: var(--tg-orange);
+  border-color: var(--tg-orange);
+  color: #fff;
+}
