@@ -20,7 +20,6 @@ $cartCount = auth()->check() ? (int) \App\Models\CartItem::where('user_id', auth
 <body>
   @yield('body_top')
   <div>
-    <!-- Topbar -->
     <div class="topbar text-white d-none d-lg-block">
       <div class="container d-flex justify-content-between align-items-center py-2">
         <div>
@@ -35,8 +34,6 @@ $cartCount = auth()->check() ? (int) \App\Models\CartItem::where('user_id', auth
         </div>
       </div>
     </div>
-    <!-- Topbar End -->
-    <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-trigear" data-bs-theme="dark">
       <div class="container">
         <a class="navbar-brand" href="{{ route('home') }}">
@@ -95,7 +92,6 @@ $cartCount = auth()->check() ? (int) \App\Models\CartItem::where('user_id', auth
         </div>
       </div>
     </nav>
-    <!-- Navbar End -->
   </div>
 
   @if (session('success') || session('error'))
@@ -113,7 +109,6 @@ $cartCount = auth()->check() ? (int) \App\Models\CartItem::where('user_id', auth
 
   @yield('content')
 
-  <!-- Footer -->
   <footer class="footer text-white mt-5">
     <div class="container py-5">
       <div class="row g-5">
@@ -155,7 +150,6 @@ $cartCount = auth()->check() ? (int) \App\Models\CartItem::where('user_id', auth
       <div class="container text-center text-md-start text-white-50">&copy; 2026 TriGear. All rights reserved.</div>
     </div>
   </footer>
-  <!-- Footer End -->
 
   @yield('after_footer')
 

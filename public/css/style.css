@@ -3,12 +3,10 @@
   --tg-teal-dark: #14504d;
   --tg-teal-darker: #0e2f2d;
   --tg-orange: #ff5a1f;
-  /* bayangan oranye "mewah" untuk semua elemen hover */
   --tg-glow: 0 20px 40px rgba(255, 90, 31, 0.3), 0 8px 16px rgba(20, 80, 77, 0.15);
   --tg-glow-soft: 0 8px 20px rgba(255, 90, 31, 0.25);
 }
 
-/*** Topbar ***/
 .topbar {
   background: var(--tg-teal-darker);
   font-size: 0.875rem;
@@ -24,7 +22,6 @@
   color: var(--tg-orange);
 }
 
-/*** Navbar (existing markup, only colors added) ***/
 .navbar-trigear {
   background: var(--tg-teal-dark);
 }
@@ -39,7 +36,6 @@
   background: var(--tg-orange);
 }
 
-/*** Product cards ***/
 .btn-tg {
   color: #333;
   border: 1px solid #ced4da;
@@ -102,7 +98,6 @@
   font-size: 0.9rem;
 }
 
-/* kalau kartu terlalu sempit, harga turun di atas tombol */
 @container (max-width: 269px) {
   .product-body > .d-flex {
     flex-direction: column;
@@ -111,7 +106,6 @@
   }
 }
 
-/*** Footer ***/
 .footer {
   background: var(--tg-teal-darker);
 }
@@ -148,7 +142,6 @@
   color: var(--tg-orange);
 }
 
-/*** Hero carousel ***/
 .hero-slide {
   min-height: 380px;
   display: flex;
@@ -206,7 +199,6 @@
   transform: translateY(-3px);
   box-shadow: var(--tg-glow-soft);
 }
-/*** Hero overlay ***/
 .hero-slide {
   position: relative;
 }
@@ -220,7 +212,6 @@
   position: relative;
 }
 
-/*** Category filter ***/
 .filter-btn {
   transition: 0.3s;
   background: #f4f6f8;
@@ -238,7 +229,6 @@
   box-shadow: var(--tg-glow-soft);
 }
 
-/*** Page header (about, shop, contact) ***/
 .page-header {
   background-image: linear-gradient(135deg, var(--tg-teal), var(--tg-teal-dark));
   color: #fff;
@@ -253,7 +243,6 @@
   color: rgba(255, 255, 255, 0.75);
 }
 
-/*** About & Contact ***/
 .about-box {
   border: 1px solid var(--tg-orange);
   border-radius: 10px;
@@ -321,7 +310,6 @@
   outline-offset: 4px;
 }
 
-/*** Shop by category ***/
 .category-card {
   position: relative;
   min-height: 380px;
@@ -385,7 +373,6 @@
   color: #fff;
 }
 
-/*** Search box ***/
 .search-box {
   position: relative;
 }
@@ -415,7 +402,6 @@
   color: #555;
 }
 
-/*** FAQ ***/
 .faq-box {
   background: #eaf4f3;
   border-radius: 24px;
@@ -456,7 +442,6 @@
   color: #5c6b6a;
 }
 
-/*** Logo hover ***/
 .logo-img {
   transition: 0.8s;
 }
@@ -464,7 +449,6 @@
   box-shadow: 0 0 25px rgba(255, 90, 31, 0.6);
 }
 
-/*** Back to top ***/
 .back-to-top {
   position: fixed;
   right: 1.5rem;
@@ -494,7 +478,6 @@
   transform: translateY(-4px);
 }
 
-/*** Preloader ***/
 #preloader {
   position: fixed;
   inset: 0;
@@ -548,13 +531,11 @@
   }
 }
 
-/*** Product image size ***/
 .product-img img {
   height: 220px;
   object-fit: cover;
 }
 
-/*** Equal height product cards ***/
 .product-col {
   display: flex;
 }
@@ -568,7 +549,6 @@
   display: flex;
   flex-direction: column;
 }
-/*** Preloader: only on first visit and reload ***/
 .no-preloader #preloader {
   display: none;
 }
@@ -577,7 +557,6 @@
   object-position: center 80%;
 }
 
-/*** Sticky header (topbar + navbar) ***/
 .site-header {
   position: sticky;
   top: 0;

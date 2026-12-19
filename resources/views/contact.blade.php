@@ -3,7 +3,6 @@
 
 @section('content')
 
-<!-- Page Header -->
 <div class="page-header">
   <div class="container">
     <h1>Contact</h1>

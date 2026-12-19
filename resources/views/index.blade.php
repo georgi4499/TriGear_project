@@ -9,7 +9,6 @@
 </script>
 @endsection
 @section('body_top')
-<!-- Preloader -->
 <div id="preloader">
   <img src="{{ asset('img/logo.jpeg') }}" alt="TriGear" height="80" class="rounded mb-4 preloader-logo" />
   <div class="preloader-bar"><span></span></div>
@@ -21,7 +20,6 @@
 
 @section('content')
 
-<!-- Hero Carousel -->
 <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -69,9 +67,7 @@
     <span class="visually-hidden">Next</span>
   </button>
 </div>
-<!-- Hero Carousel End -->
 
-<!-- Category -->
 <section class="container pt-5">
   <h2 class="mb-4">Shop by Category</h2>
   <div class="row g-4">
@@ -95,9 +91,7 @@
     </div>
   </div>
 </section>
-<!-- Category End -->
 
-<!-- Products -->
 <section class="container py-5">
   <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
     <h2 class="mb-0">Latest Products</h2>
@@ -114,9 +108,7 @@
     @endforeach
   </div>
 </section>
-<!-- Products End -->
 
-<!-- FAQ -->
 <section class="container py-5">
   <div class="faq-box p-4 p-lg-5">
     <div class="row g-5 align-items-center">
@@ -169,6 +161,5 @@
     </div>
   </div>
 </section>
-<!-- FAQ End -->
 
 @endsection

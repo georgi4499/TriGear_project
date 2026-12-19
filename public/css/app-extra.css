@@ -1,7 +1,3 @@
-/*
- * Style tambahan untuk halaman baru (login, cart, checkout, orders).
- * style.css milik TriGear TIDAK diubah sama sekali.
- */
 .btn-tg-solid {
     background: var(--tg-orange);
     border: 1px solid var(--tg-orange);
@@ -29,7 +25,6 @@
     flex-shrink: 0;
 }
 
-/* fokus oranye hanya untuk form di halaman baru (form Contact tidak terpengaruh) */
 .tg-form .form-control:focus,
 .tg-form .form-select:focus {
     border-color: var(--tg-orange);
@@ -52,11 +47,11 @@
     color: #fff;
 }
 .flash-toast {
-    position: fixed; /* melayang, tidak mendorong konten */
+    position: fixed;
     top: 20px;
     left: 50%;
     transform: translateX(-50%);
-    z-index: 2000; /* di atas navbar dan slider */
+    z-index: 2000;
     display: flex;
     align-items: center;
     gap: 16px;

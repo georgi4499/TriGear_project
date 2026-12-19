@@ -11,11 +11,11 @@ return new class extends Migration
         Schema::create('orders', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained()->cascadeOnDelete();
-            $table->string('code')->unique();                 // contoh: TG-261218-AB12C
+            $table->string('code')->unique();
             $table->unsignedBigInteger('total');
-            $table->string('status')->default('pending');     // pending | paid | cancelled
-            $table->string('payment_method');                 // bank_transfer | ewallet
-            $table->string('payment_reference')->nullable();  // nomor VA / kode QR
+            $table->string('status')->default('pending');
+            $table->string('payment_method');
+            $table->string('payment_reference')->nullable();
             $table->string('recipient_name');
             $table->string('phone');
             $table->text('address');
@@ -27,9 +27,9 @@ return new class extends Migration
             $table->id();
             $table->foreignId('order_id')->constrained()->cascadeOnDelete();
             $table->foreignId('product_id')->nullable()->constrained()->nullOnDelete();
-            $table->string('product_name');                   // snapshot, tetap ada walau produk dihapus
+            $table->string('product_name');
             $table->string('image')->nullable();
-            $table->unsignedBigInteger('price');              // harga saat dibeli
+            $table->unsignedBigInteger('price');
             $table->unsignedInteger('quantity');
             $table->timestamps();
         });

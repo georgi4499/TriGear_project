@@ -3,7 +3,6 @@
 
 @section('content')
 
-    <!-- Page Header -->
     <div class="page-header">
       <div class="container">
         <h1>Shop</h1>
@@ -16,7 +15,6 @@
       </div>
     </div>
 
-    <!-- Products -->
     <section class="container py-5">
       <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
         <h2 class="mb-0">Product Catalog</h2>
@@ -36,6 +34,5 @@
         @endif
       </div>
     </section>
-    <!-- Products End -->
 
 @endsection

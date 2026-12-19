@@ -50,7 +50,6 @@ class CheckoutController extends Controller
             $lines = [];
 
             foreach ($items as $item) {
-                // kunci baris produk supaya stok tidak balapan antar pembeli
                 $product = Product::whereKey($item->product_id)->lockForUpdate()->first();
 
                 if (! $product || $product->stock < $item->quantity) {
@@ -66,7 +65,7 @@ class CheckoutController extends Controller
             $order = Order::create([
                 'user_id' => $user->id,
                 'code' => 'TG-' . now()->format('ymd') . '-' . strtoupper(Str::random(5)),
-                'total' => $total, // dihitung ulang dari harga di database, bukan dari browser
+                'total' => $total,
                 'status' => Order::PENDING,
                 'payment_method' => $data['payment_method'],
                 'payment_reference' => $data['payment_method'] === 'bank_transfer'

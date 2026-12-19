@@ -39,11 +39,6 @@ class OrderController extends Controller
         return view('orders.pay', compact('order'));
     }
 
-    /**
-     * DEMO: tombol ini mensimulasikan pembayaran berhasil.
-     * Untuk produksi, ganti dengan payment gateway (mis. Midtrans/Xendit)
-     * yang mengubah status lewat webhook/callback.
-     */
     public function confirm(Order $order)
     {
         $this->own($order);

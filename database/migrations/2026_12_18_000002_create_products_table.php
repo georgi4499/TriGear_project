@@ -13,14 +13,14 @@ return new class extends Migration
             $table->foreignId('category_id')->constrained()->cascadeOnDelete();
             $table->string('name');
             $table->text('description')->nullable();
-            $table->unsignedBigInteger('price');          // dalam Rupiah, contoh 2250000
+            $table->unsignedBigInteger('price');
             $table->unsignedInteger('stock')->default(100);
-            $table->string('image');                       // contoh: img/adizero.jpg
+            $table->string('image');
             $table->string('image_alt')->nullable();
-            $table->string('image_class')->nullable();     // contoh: img-low
-            $table->text('image_remote')->nullable();      // link cadangan bila file lokal belum ada
+            $table->string('image_class')->nullable();
+            $table->text('image_remote')->nullable();
             $table->boolean('lazy_load')->default(false);
-            $table->unsignedTinyInteger('featured_order')->nullable(); // tampil di "Latest Products" (Home)
+            $table->unsignedTinyInteger('featured_order')->nullable();
             $table->timestamps();
         });
     }

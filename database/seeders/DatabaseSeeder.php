@@ -12,7 +12,6 @@ class DatabaseSeeder extends Seeder
     {
         $this->call(CatalogSeeder::class);
 
-        // Akun demo untuk mencoba login
         User::updateOrCreate(
             ['email' => 'demo@trigear.com'],
             ['name' => 'Demo User', 'password' => Hash::make('password')]

@@ -1,4 +1,3 @@
-    <!-- Page Header -->
     <div class="page-header">
       <div class="container">
         <h1>{{ $title }}</h1>
